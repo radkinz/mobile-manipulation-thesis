@@ -21,7 +21,7 @@ flowchart LR
 
 ## Archived evaluation
 
-All 100 episodes met the criterion of keeping the finger body within 0.18 m of the ball for five consecutive control steps. Mean final distance was 0.1441 m, mean closest distance was 0.1225 m and episodes averaged 238.28 steps.
+The policy met the criterion from all four starting positions, keeping the finger body within 0.18 m of the ball for five consecutive control steps. The evaluation ran 100 episodes, but the policy and simulation are deterministic and the start is drawn from four fixed positions, so the log repeats four distinct runs. The averages below are weighted by how often each start was drawn. Mean final distance was 0.1441 m, mean closest distance was 0.1225 m and episodes averaged 238.28 steps.
 
 **The motion split missed its target.** The mean ratio was 0.0459 against a target of 0.45. Its numerator sums absolute commanded base travel. Its denominator adds the sum of arm command change norms. This mixes translation and joint angles, so the ratio depends on scaling and cannot measure energy or physical work. Reaching does not demonstrate grasping, disturbance recovery or hardware performance.
 

@@ -1,1 +1,1 @@
-For my MIT thesis, I trained a simulated mobile manipulator to coordinate its base and arm. All 100 evaluation episodes met the reach criterion, but the policy relied far less on base motion than the reward encouraged.
+For my MIT thesis, I trained a simulated mobile manipulator to coordinate its base and arm. The policy met the reach criterion from all four starting positions, but it relied far less on base motion than the reward encouraged.
