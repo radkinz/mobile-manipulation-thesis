@@ -1,0 +1,12 @@
+.env*
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+logs/
+plots/
+external/
+spot_arm_local.xml
+rl_runs/
+eval_results/
+*.zip
